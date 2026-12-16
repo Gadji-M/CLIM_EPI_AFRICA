@@ -21,10 +21,7 @@ maintenant au niveau **national et annuel**, sans données par district.
 - `src/climepi/annual.py` : validation, rétro-test temporel et modèle annuel de référence.
 - `scripts/download_public_data.py` : téléchargements des indicateurs OMS et des données ouvertes.
 - `scripts/build_national_annual_dataset.py` : construction du CSV national annuel depuis les extractions OMS.
-- `scripts/generate_thesis.py` : génération du mémoire Word, de ses tableaux et de ses figures.
-- `scripts/generate_presentation.py` : génération du diaporama de soutenance PowerPoint.
 - `database/schema.sql` : schéma relationnel pays/année.
-- `docs/Memoire_CLIM_EPI_AFRICA.docx` : mémoire de travail conforme au template.
 - `docs/data-sources.md`, `docs/Downloaded-data-summary.md` et `data/README.md` : sources, bilan et format.
 
 ## Installation
