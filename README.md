@@ -105,30 +105,6 @@ minimales sont `pathogen`, `country_iso3`, `year`, `cases`. Les métadonnées
 facultatives `case_definition` et `source_indicator` aident à interpréter la
 série. Une ligne représente un pathogène, un pays et une année.
 
-## Régénérer le mémoire
-
-Après la préparation des jeux sanitaires et climatiques, exécuter :
-
-```bash
-python scripts/generate_thesis.py
-```
-
-Le modèle DOCX institutionnel utilisé doit être présent à la racine du projet;
-il n’est pas inclus dans le dépôt.
-
-Le document Word est écrit dans `docs/Memoire_CLIM_EPI_AFRICA.docx`. Le chapitre
-des résultats contient des tableaux calculés depuis les CSV préparés et des
-figures PNG intégrées au document; les images temporaires sont supprimées à la
-fin de la génération.
-
-Le diaporama de soutenance se génère avec :
-
-```bash
-python scripts/generate_presentation.py
-```
-
-Il est écrit dans `docs/Soutenance_CLIM_EPI_AFRICA.pptx`.
-
 ## API facultative
 
 ```bash
